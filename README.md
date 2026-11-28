@@ -1,6 +1,6 @@
 # rfizap：折叠脉冲星数据的 RFI 清理与复核
 
-rfizap 用于批量清理 PSRCHIVE archive 中受射频干扰（RFI）影响的通道、子积分和局部单元，并生成诊断图与质量报告；`rficheck` 用于人工复核和分类。
+rfizap 用于批量清理 PSRFITS folded archive 中受射频干扰（RFI）影响的通道、子积分和局部单元，并生成诊断图与质量报告；`rficheck` 用于人工复核和分类。
 
 **输入文件不会被修改。** 清理通过将受影响单元的权重置零实现，保留数据值、维度和偏振。PSRFITS 输出只更新 `DAT_WTS` 和相关校验和，其余数据区域保持不变；其他格式由 PSRCHIVE 写出。
 
