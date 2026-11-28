@@ -1,6 +1,6 @@
 # rfizap：折叠脉冲星数据的 RFI 清理与复核
 
-#作者：安政旭 西华师范大学/中国科学院新疆天文台，with gpt-6.1-sol
+作者：安政旭 西华师范大学/中国科学院新疆天文台，with gpt-6.1-sol
 
 rfizap 用于批量清理 PSRFITS folded archive 中受射频干扰（RFI）影响的通道、子积分和局部单元，并生成诊断图与质量报告；`rficheck` 用于人工复核和分类。
 
